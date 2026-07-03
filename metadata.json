@@ -1,0 +1,5 @@
+{
+  "name": "AMS Travel",
+  "description": "A local travel discovery app for Cambodia, featuring attractions, restaurants, hotels, and activities.",
+  "requestFramePermissions": ["geolocation"]
+}

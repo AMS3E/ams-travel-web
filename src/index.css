@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Suwannaphum:wght@400;700;900&display=swap');
+@import "leaflet/dist/leaflet.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-khmer: "Suwannaphum", serif;
+  
+  --color-ams-red: #D31E25;
+  --color-ams-blue: #1B3664;
+  --color-ams-gold: #FDB913;
+  --color-ams-gradient-start: #D31E25;
+  --color-ams-gradient-end: #1B3664;
+
+  --color-khmer-cream: #F9F6F0;
+  --color-khmer-stone: #2D2B2A;
+  --color-khmer-gold: #D4AF37;
+  
+  /* Travel / Nature / Temple Palette */
+  --color-temple-sand: #E8DCC4;
+  --color-temple-earth: #8A785D;
+  --color-jungle-green: #2C4C3B;
+  --color-jungle-light: #4A7059;
+  --color-khmer-silk: #4A2B29;
+}
+
+@layer utilities {
+  .bg-ams-gradient {
+    background: linear-gradient(to right, var(--color-ams-gradient-start), var(--color-ams-gradient-end));
+  }
+  .khmer-gradient {
+    background: linear-gradient(135deg, var(--color-khmer-stone), var(--color-jungle-green));
+  }
+  .silk-gradient {
+    background: linear-gradient(135deg, var(--color-jungle-green), var(--color-temple-earth));
+  }
+  .text-ams-gradient {
+    background: linear-gradient(to right, var(--color-ams-gradient-start), var(--color-ams-gradient-end));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .bg-khmer-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4AF37' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 1rem);
+  }
+}
